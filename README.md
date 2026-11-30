@@ -165,4 +165,25 @@ Los módulos principales son:
 
 La separación de funcionalidades facilita la comprensión, modificación y mantenimiento del código.
 
+## Evidencias visuales del funcionamiento
 
+
+### Sala 1. Peces tropicales
+
+![Sala de peces tropicales](Evidencias/sala_1.jpg)
+
+### Sala 2. Peces de agua dulce
+
+![Sala de peces de agua dulce](Evidencias/sala_2.jpg)
+
+### Sala 3. Medusas
+
+![Sala de medusas](Evidencias/sala_3.jpg)
+
+### Sala 4. Arrecifes de coral
+
+![Sala de arrecifes de coral](Evidencias/sala_4.jpg)
+
+### Carteles informativos
+
+![Carteles informativos](Evidencias/carteles.jpg)
