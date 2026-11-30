@@ -40,6 +40,16 @@ El entorno fue desarrollado en Unity, utilizando técnicas de modelado tridimens
 | GitHub | Plataforma de almacenamiento y distribución del código fuente. |
 | Windows | Sistema operativo de desarrollo y ejecución. |
 
+## Integrante
+
+Proyecto de desarrollo individual.
+
+- **Nombre:** Hernández Monroy Melissa.
+- **Institución:** Instituto Politécnico Nacional (IPN).
+- **Escuela:** Escuela Superior de Cómputo (ESCOM).
+- **Materia:** Graficación por Computadora.
+- **Grupo:** 6CV3.
+- **Año:** 2026.
 
 
 ## Requisitos del sistema
@@ -156,8 +166,3 @@ Los módulos principales son:
 La separación de funcionalidades facilita la comprensión, modificación y mantenimiento del código.
 
 
-## Finalidad académica
-
-El Acuario Virtual 3D fue desarrollado como proyecto final de la materia de Graficación por Computadora, con la finalidad de aplicar los conocimientos adquiridos durante el curso mediante la creación de un entorno tridimensional interactivo.
-
-El proyecto integra elementos de modelado, animación, iluminación, materiales, transformaciones geométricas, renderizado y programación, permitiendo representar un espacio virtual con fines educativos y recreativos.
