@@ -167,6 +167,9 @@ La separación de funcionalidades facilita la comprensión, modificación y mant
 
 ## Evidencias visuales del funcionamiento
 
+### Menu principal
+
+![Menu Principal](Evidencias/menu_principal.jpg)
 
 ### Sala 1. Peces tropicales
 
