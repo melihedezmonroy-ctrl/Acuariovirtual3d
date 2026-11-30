@@ -111,6 +111,12 @@ Para descargar y abrir el código fuente del proyecto, se deben realizar los sig
 7. Utilizar el teclado y el ratón para realizar el recorrido.
 8. Presionar nuevamente Play para detener la ejecución dentro del editor.
 
+## Descarga del ejecutable
+
+El Acuario Virtual 3D está disponible para Windows de 64 bits. No es necesario instalar Unity para utilizar la aplicación.
+
+[Descargar Acuario Virtual 3D v1.0.0](https://github.com/melihedezmonroy-ctrl/Acuariovirtual3d/releases/download/v1.0.0/AcuarioVirtual3D_v1.0.zip)
+
 ### Ejecución desde el archivo ejecutable
 
 Una vez publicada la versión compilada en la sección Releases del repositorio:
